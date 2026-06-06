@@ -11,3 +11,10 @@ Ejercicio 5
 
 En la linea 25 habia String[] listadoPakemon = {"Staryu", "Mew", "Pikachu", "Charmander", "Lapras", "Gyarados"}; en
 la "versión final"
+
+
+Ejercicio 8
+
+Dependiendo de la situación si en las ramas creadas no os estais pisando git dejara unir las ramas sin ningún problema
+en cambio si os pisáis saldrá un aviso y te enseñara donde os pisáis con que os quereis quedar y apartir de hay decides con que te quedas y como lo resuelves.
+
