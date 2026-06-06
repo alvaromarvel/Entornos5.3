@@ -7,15 +7,15 @@ package entornos3t2;
 /**
  * Clase principal, sólo sirve para crear objetos y probar
  *
- * @author PACO
+ * @author Alvaro Martinez Velasco
+ * @version 1.0
  */
 public class Entornos3T2 {
 
     private int numRamas;
     private String ramaPrincipal;
     private String ramaEvolucionada;
-    
-    
+
     /**
      * @param args the command line arguments
      */
@@ -25,7 +25,6 @@ public class Entornos3T2 {
         juego1.cogerPakeball();
         juego1.cogerPakeball();
 
-        
         //intento capturar pakemons
         String[] listadoPakemon = {"Staryu", "Mew", "Pikachu", "Charmander", "Lapras", "Gyarados"};
         capturarLista(listadoPakemon, juego1);
