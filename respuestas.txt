@@ -1,0 +1,7 @@
+Ejercicio 3 
+
+A Hay 3 ramas
+
+B La rama principal es la main
+
+C La rama con mas commits es la rama Master con 12 commits
